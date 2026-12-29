@@ -209,6 +209,10 @@ one. Settings › GPU driver downloads it, or imports a driver `.zip` you have. 
 *tested* on testers' phones, *worth trying*, *fallback*, *not advised*, *won't work*. The preset is the normal app's
 suggestion; Lite suggests one step lighter and no shadows. The FPS limit suggestion is 30 everywhere.
 
+Already have an AdrenoTools ZIP? In **Settings › GPU driver**, scroll down to **Choose yourself**
+and tap **Import driver (.zip)**. Select the ZIP without extracting it. If you downloaded it with
+[Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/en.md), look in the creator’s subfolder.
+
 **Adreno (Qualcomm)**
 
 | GPU | Recommended driver | Other choices | Preset |
