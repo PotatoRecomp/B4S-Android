@@ -213,6 +213,10 @@ Pengaturan › Driver GPU mengunduhnya, atau mengimpor `.zip` driver yang kamu p
 *Teruji di HP tester*, *Bisa dicoba*, *Cadangan*, *Tidak disarankan*, *Tidak bisa*. Preset adalah saran aplikasi
 biasa; Lite menyarankan satu tingkat lebih ringan dan tanpa bayangan. Saran Batas FPS adalah 30 di semua GPU.
 
+Sudah punya ZIP AdrenoTools? Buka **Pengaturan › Driver GPU**, gulir ke bagian **Pilih sendiri**,
+lalu ketuk **Impor driver (.zip)**. Pilih file ZIP tanpa mengekstraknya. Kalau kamu mengunduhnya lewat
+[Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/id.md), cari file di subfolder kreator.
+
 **Adreno (Qualcomm)**
 
 | GPU | Driver yang disarankan | Pilihan lain | Preset |
